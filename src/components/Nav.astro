@@ -1,0 +1,86 @@
+---
+---
+
+<nav>
+	<a href="#top" class="logo">BB</a>
+	<div class="links">
+		<a href="#about">About</a>
+		<a href="#achievements">Achievements</a>
+		<a href="#experience">Experience</a>
+		<a href="#expertise">Expertise</a>
+		<a href="#contact" class="cta">Contact</a>
+	</div>
+</nav>
+
+<style>
+	nav {
+		position: fixed;
+		top: 0;
+		left: 0;
+		right: 0;
+		z-index: 100;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 1rem 2rem;
+		background: rgba(10, 10, 15, 0.8);
+		backdrop-filter: blur(12px);
+		-webkit-backdrop-filter: blur(12px);
+		border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+	}
+
+	.logo {
+		font-size: 1.25rem;
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		background: linear-gradient(135deg, #818cf8, #a855f7);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+		background-clip: text;
+	}
+
+	.links {
+		display: flex;
+		align-items: center;
+		gap: 2rem;
+	}
+
+	.links a {
+		font-size: 0.875rem;
+		font-weight: 500;
+		color: #a1a1aa;
+		transition: color 0.2s;
+	}
+
+	.links a:hover {
+		color: #e4e4e7;
+	}
+
+	.links a.cta {
+		padding: 0.5rem 1.25rem;
+		background: linear-gradient(135deg, #6366f1, #a855f7);
+		border-radius: 8px;
+		color: white;
+		font-weight: 600;
+		transition: opacity 0.2s;
+	}
+
+	.links a.cta:hover {
+		opacity: 0.9;
+		color: white;
+	}
+
+	@media (max-width: 768px) {
+		nav {
+			padding: 0.75rem 1rem;
+		}
+
+		.links {
+			gap: 1rem;
+		}
+
+		.links a:not(.cta) {
+			display: none;
+		}
+	}
+</style>
