@@ -1,0 +1,113 @@
+---
+const achievements = [
+	{
+		metric: '1M+',
+		label: 'Users at Braavos',
+		detail: '0 to 1M with 3 people, against a 45-person competitor',
+	},
+	{
+		metric: '220K',
+		label: 'Community at mySwap',
+		detail: 'Third TVL on Starknet',
+	},
+	{
+		metric: '3d → 2h',
+		label: 'Campaign briefs',
+		detail: 'With AI-native workflow automation',
+	},
+	{
+		metric: '5w → 4d',
+		label: 'Technical articles',
+		detail: 'AI-powered content engine',
+	},
+	{
+		metric: '2×',
+		label: 'Communities to 1M+',
+		detail: 'Where most projects plateau under 50K engaged',
+	},
+	{
+		metric: '19K',
+		label: 'LinkedIn followers',
+		detail: '500+ connections across the Web3 ecosystem',
+	},
+];
+---
+
+<section id="achievements">
+	<p class="section-title">Key Achievements</p>
+	<h2 class="section-heading">Track record that speaks in numbers.</h2>
+	<div class="grid">
+		{
+			achievements.map((a) => (
+				<div class="card">
+					<p class="metric">{a.metric}</p>
+					<p class="label">{a.label}</p>
+					<p class="detail">{a.detail}</p>
+				</div>
+			))
+		}
+	</div>
+</section>
+
+<style>
+	.grid {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 1.25rem;
+	}
+
+	.card {
+		padding: 2rem;
+		background: rgba(255, 255, 255, 0.02);
+		border: 1px solid rgba(255, 255, 255, 0.06);
+		border-radius: 16px;
+		transition: border-color 0.2s, transform 0.2s;
+	}
+
+	.card:hover {
+		border-color: rgba(99, 102, 241, 0.3);
+		transform: translateY(-4px);
+	}
+
+	.metric {
+		font-size: 2.5rem;
+		font-weight: 800;
+		letter-spacing: -0.03em;
+		background: linear-gradient(135deg, #818cf8, #a855f7);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+		background-clip: text;
+		margin: 0 0 0.5rem;
+		line-height: 1;
+	}
+
+	.label {
+		font-size: 0.9375rem;
+		font-weight: 600;
+		color: #e4e4e7;
+		margin: 0 0 0.375rem;
+	}
+
+	.detail {
+		font-size: 0.8125rem;
+		color: #71717a;
+		margin: 0;
+		line-height: 1.5;
+	}
+
+	@media (max-width: 900px) {
+		.grid {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+
+	@media (max-width: 560px) {
+		.grid {
+			grid-template-columns: 1fr;
+		}
+
+		.metric {
+			font-size: 2rem;
+		}
+	}
+</style>

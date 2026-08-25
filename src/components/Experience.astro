@@ -1,0 +1,176 @@
+---
+const experiences = [
+	{
+		company: 'AuditHub',
+		role: 'VP of Marketing',
+		period: 'May 2026 — Present',
+		description:
+			'Leading marketing at a blockchain security platform built on formal verification. Mission: turn "Formally Verified" into the new standard in Web3 security. Architecting an AI-native operating model from day one — workflows redesigned, hybrid human + AI team, content engine as core infrastructure. Owning marketing strategy, brand architecture, full budget allocation, and team development.',
+	},
+	{
+		company: 'BertofB',
+		role: 'CMO & Marketing Consultant',
+		period: 'Jul 2024 — Apr 2026',
+		description:
+			'Independent consulting. Built AI-native marketing systems for deep tech companies. Chose to build with two people and a system instead of five FTEs. Campaign briefs from 3 days to 2 hours. Technical articles from 5 weeks to 4 days. All built in just two months.',
+	},
+	{
+		company: 'Braavos — Crypto Asset Management',
+		role: 'Marketing Lead',
+		period: 'Jul 2022 — Jun 2024',
+		description:
+			'Scaled Braavos on Starknet from 0 to 1M users with 3 people, against a 45-person competitor. Built mySwap to 3rd TVL on Starknet with 220K community. Deep involvement in DeFi, restaking, and modular infrastructure ecosystems, notably within the Starknet and Eigenlayer ecosystems.',
+	},
+	{
+		company: 'Forbes Communications Council',
+		role: 'Official Contributor',
+		period: 'Oct 2021 — Sep 2022',
+		description:
+			'Recognized as a Growth Marketing Expert. Contributed articles and insights on growth strategy, marketing automation, and digital transformation to the Forbes Communications Council.',
+	},
+	{
+		company: 'Swiss Digital Marketers (SDM)',
+		role: 'Founder & Lead Consultant',
+		period: 'Apr 2016 — Apr 2022',
+		description:
+			'Founded a growth marketing agency focused on scaling web3 and fintech startups. Provided Ad-Interim CMO services, growth strategy consulting, and operational implementation across content marketing, SEO, PPC, social media, and influencer marketing. Team of up to 7 FTE.',
+	},
+	{
+		company: 'Innovation World Network Switzerland',
+		role: 'Advisory Board Member',
+		period: 'Aug 2018 — Jun 2021',
+		description:
+			'Served on the advisory board supporting innovation and networking across the Swiss business community.',
+	},
+	{
+		company: 'HWZ Hochschule für Wirtschaft Zürich',
+		role: 'Senior Guest Lecturer — Digital Marketing & Social Media',
+		period: 'Apr 2019 — Jul 2020',
+		description:
+			'Taught digital marketing and social media at the Zurich University of Applied Sciences in Business Administration.',
+	},
+	{
+		company: 'MIT Sloan School of Management',
+		role: 'Executive Education — Leading Organizations for High-Velocity Performance',
+		period: '2024',
+		description:
+			'Completed executive education program focused on leading organizations in high-velocity, rapidly changing environments.',
+	},
+];
+---
+
+<section id="experience">
+	<p class="section-title">Experience</p>
+	<h2 class="section-heading">2020 — Present</h2>
+	<div class="timeline">
+		{
+			experiences.map((exp) => (
+				<div class="entry">
+					<div class="marker" />
+					<div class="entry-content">
+						<div class="header">
+							<div>
+								<h3>{exp.company}</h3>
+								<p class="role">{exp.role}</p>
+							</div>
+							<span class="period">{exp.period}</span>
+						</div>
+						<p class="desc">{exp.description}</p>
+					</div>
+				</div>
+			))
+		}
+	</div>
+</section>
+
+<style>
+	.timeline {
+		position: relative;
+		padding-left: 2rem;
+	}
+
+	.timeline::before {
+		content: '';
+		position: absolute;
+		left: 7px;
+		top: 8px;
+		bottom: 8px;
+		width: 2px;
+		background: linear-gradient(
+			180deg,
+			rgba(99, 102, 241, 0.4),
+			rgba(168, 85, 247, 0.1)
+		);
+	}
+
+	.entry {
+		position: relative;
+		padding-bottom: 2.5rem;
+	}
+
+	.entry:last-child {
+		padding-bottom: 0;
+	}
+
+	.marker {
+		position: absolute;
+		left: -2rem;
+		top: 6px;
+		width: 16px;
+		height: 16px;
+		border-radius: 50%;
+		background: #0a0a0f;
+		border: 2px solid #818cf8;
+		box-shadow: 0 0 12px rgba(99, 102, 241, 0.4);
+	}
+
+	.header {
+		display: flex;
+		justify-content: space-between;
+		align-items: flex-start;
+		gap: 1rem;
+		margin-bottom: 0.5rem;
+	}
+
+	h3 {
+		font-size: 1.125rem;
+		font-weight: 700;
+		color: #f4f4f5;
+		margin: 0 0 0.125rem;
+	}
+
+	.role {
+		font-size: 0.875rem;
+		font-weight: 500;
+		color: #818cf8;
+		margin: 0;
+	}
+
+	.period {
+		font-size: 0.75rem;
+		font-weight: 500;
+		color: #71717a;
+		white-space: nowrap;
+		flex-shrink: 0;
+		padding-top: 2px;
+	}
+
+	.desc {
+		font-size: 0.9375rem;
+		color: #a1a1aa;
+		margin: 0;
+		line-height: 1.65;
+		max-width: 680px;
+	}
+
+	@media (max-width: 640px) {
+		.header {
+			flex-direction: column;
+			gap: 0.25rem;
+		}
+
+		.period {
+			font-size: 0.8125rem;
+		}
+	}
+</style>

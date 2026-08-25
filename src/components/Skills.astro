@@ -1,0 +1,54 @@
+---
+const skills = [
+	'AI-Native Marketing Systems',
+	'Web3 & Blockchain Security',
+	'DeFi & Restaking',
+	'Growth Strategy & Execution',
+	'Go-to-Market Strategy',
+	'Community Building',
+	'Brand Architecture',
+	'Ecosystem Partnerships',
+	'Content Marketing',
+	'SEO & PPC',
+	'Influencer Marketing',
+	'Marketing Automation',
+	'Strategic Positioning',
+	'Analytics & Data Infrastructure',
+];
+---
+
+<section id="expertise">
+	<p class="section-title">Expertise</p>
+	<h2 class="section-heading">Where I create leverage.</h2>
+	<div class="tags">
+		{skills.map((s) => <span class="tag">{s}</span>)}
+	</div>
+</section>
+
+<style>
+	.tags {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+	}
+
+	.tag {
+		padding: 0.625rem 1.25rem;
+		background: rgba(255, 255, 255, 0.03);
+		border: 1px solid rgba(255, 255, 255, 0.08);
+		border-radius: 100px;
+		font-size: 0.875rem;
+		font-weight: 500;
+		color: #d4d4d8;
+		transition:
+			border-color 0.2s,
+			color 0.2s,
+			background 0.2s;
+	}
+
+	.tag:hover {
+		border-color: rgba(99, 102, 241, 0.4);
+		background: rgba(99, 102, 241, 0.08);
+		color: #e4e4e7;
+	}
+</style>
